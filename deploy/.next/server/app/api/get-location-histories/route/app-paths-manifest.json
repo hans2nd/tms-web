@@ -1,0 +1,3 @@
+{
+  "/api/get-location-histories/route": "app/api/get-location-histories/route.js"
+}

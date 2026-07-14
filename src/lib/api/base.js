@@ -1,5 +1,12 @@
 export async function apiFetch(url, errorMessage, options = {}) {
   try {
+    // Jika URL dimulai dengan /api/, arahkan ke Laravel backend
+    if (url.startsWith('/api/')) {
+      const backendUrl =
+        process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:8000';
+      url = `${backendUrl}${url}`;
+    }
+
     const response = await fetch(url, options);
     const data = await response.json();
 

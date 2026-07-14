@@ -1,13 +1,19 @@
 // File: prisma/schema.prisma
 
 generator client {
-  provider = "prisma-client-js"
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
 }
 
+//datasource db {
+//provider  = "postgresql"
+//url       = env("POSTGRES_PRISMA_URL")
+//directUrl = env("POSTGRES_URL_NON_POOLING")
+//}
+
 datasource db {
-  provider  = "postgresql"
-  url       = env("POSTGRES_PRISMA_URL")
-  directUrl = env("POSTGRES_URL_NON_POOLING")
+  provider = "mysql"
+  url      = env("DATABASE_URL")
 }
 
 // Tambahkan baris relasi "drivers" ini ke dalam model Hub yang sudah ada
@@ -16,10 +22,10 @@ model Hub {
   name         String
   acronym      String?
   hasPendingGR Boolean  @default(false)
-  lat          Float?   // Kolom latitude
-  lng          Float?   // Kolom longitude
+  lat          Float? // Kolom latitude
+  lng          Float? // Kolom longitude
   updatedAt    DateTime @updatedAt
-  drivers      Driver[] 
+  drivers      Driver[]
 }
 
 // Tambahkan model Driver baru ini di bawah
@@ -31,21 +37,21 @@ model Driver {
   type           String?
   startTime      String?
   endTime        String?
-  startBreakTime String?  // Kolom Baru
-  endBreakTime   String?  // Kolom Baru
+  startBreakTime String? // Kolom Baru
+  endBreakTime   String? // Kolom Baru
   multiday       Int?
-  speed          Float?   // Kolom Baru
-  costFactor     Float?   // Kolom Baru
-  tags           String?  // Kolom Baru (Disimpan sebagai teks/string JSON)
-  oddEven        String?  // Kolom Baru
-  minWeight      Float?   // Kolom Baru
+  speed          Float? // Kolom Baru
+  costFactor     Float? // Kolom Baru
+  tags           String? // Kolom Baru (Disimpan sebagai teks/string JSON)
+  oddEven        String? // Kolom Baru
+  minWeight      Float? // Kolom Baru
   maxWeight      Float?
-  minVolume      Float?   // Kolom Baru
+  minVolume      Float? // Kolom Baru
   maxVolume      Float?
   storage        String?
   updatedAt      DateTime @updatedAt
 
-  hubs           Hub[]    
+  hubs Hub[]
 
   @@map("drivers")
 }
@@ -82,10 +88,10 @@ model VehicleMapping {
 model TruckUsage {
   id          Int      @id @default(autoincrement())
   hubId       String
-  date        String   // Format: YYYY-MM-DD
-  storageType String   // Dry atau Frozen
-  vehicleType String   // L300, CDE, dll
-  count       Int      
+  date        String // Format: YYYY-MM-DD
+  storageType String // Dry atau Frozen
+  vehicleType String // L300, CDE, dll
+  count       Int
   description String?  @db.Text
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
@@ -96,9 +102,9 @@ model TruckUsage {
 
 model Reason {
   id          Int      @id @default(autoincrement())
-  reasons     String 
+  reasons     String
   pic         String
-  lastUpdated DateTime @updatedAt @default(now())
+  lastUpdated DateTime @default(now()) @updatedAt
 
   @@unique([reasons, pic])
   @@map("reasons")
@@ -107,7 +113,7 @@ model Reason {
 model PendingDetail {
   id               String   @id @default(cuid())
   taskId           String   @unique
-  date             String   // Format YYYY-MM-DD
+  date             String // Format YYYY-MM-DD
   internalExternal String?
   detailReason     String?  @db.Text
   groupReason      String?

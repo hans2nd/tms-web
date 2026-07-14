@@ -1,0 +1,3 @@
+{
+  "/api/get-results-summary/route": "app/api/get-results-summary/route.js"
+}

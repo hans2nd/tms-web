@@ -1,0 +1,3 @@
+{
+  "/api/get-batch-histories/route": "app/api/get-batch-histories/route.js"
+}

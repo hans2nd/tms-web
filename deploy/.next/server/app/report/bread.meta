@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/report/layout,_N_T_/report/bread/layout,_N_T_/report/bread/page,_N_T_/report/bread"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/report/bread/__PAGE__",
+    "/report/bread",
+    "/report",
+    "/_index",
+    "/_head"
+  ]
+}

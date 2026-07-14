@@ -1,0 +1,236 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/get-batch-histories",
+      "regex": "^/api/get\\-batch\\-histories(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-batch\\-histories(?:/)?$"
+    },
+    {
+      "page": "/api/get-drivers",
+      "regex": "^/api/get\\-drivers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-drivers(?:/)?$"
+    },
+    {
+      "page": "/api/get-drivers/status",
+      "regex": "^/api/get\\-drivers/status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-drivers/status(?:/)?$"
+    },
+    {
+      "page": "/api/get-hubs",
+      "regex": "^/api/get\\-hubs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-hubs(?:/)?$"
+    },
+    {
+      "page": "/api/get-location-histories",
+      "regex": "^/api/get\\-location\\-histories(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-location\\-histories(?:/)?$"
+    },
+    {
+      "page": "/api/get-result",
+      "regex": "^/api/get\\-result(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-result(?:/)?$"
+    },
+    {
+      "page": "/api/get-results-summary",
+      "regex": "^/api/get\\-results\\-summary(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-results\\-summary(?:/)?$"
+    },
+    {
+      "page": "/api/get-roles",
+      "regex": "^/api/get\\-roles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-roles(?:/)?$"
+    },
+    {
+      "page": "/api/get-tasks",
+      "regex": "^/api/get\\-tasks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-tasks(?:/)?$"
+    },
+    {
+      "page": "/api/get-trash",
+      "regex": "^/api/get\\-trash(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-trash(?:/)?$"
+    },
+    {
+      "page": "/api/get-users",
+      "regex": "^/api/get\\-users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-users(?:/)?$"
+    },
+    {
+      "page": "/api/get-vehicles",
+      "regex": "^/api/get\\-vehicles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-vehicles(?:/)?$"
+    },
+    {
+      "page": "/api/pending-details",
+      "regex": "^/api/pending\\-details(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pending\\-details(?:/)?$"
+    },
+    {
+      "page": "/api/reasons",
+      "regex": "^/api/reasons(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/reasons(?:/)?$"
+    },
+    {
+      "page": "/api/truck-usage",
+      "regex": "^/api/truck\\-usage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/truck\\-usage(?:/)?$"
+    },
+    {
+      "page": "/api/vehicle-mappings",
+      "regex": "^/api/vehicle\\-mappings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vehicle\\-mappings(?:/)?$"
+    },
+    {
+      "page": "/api/vehicle-types",
+      "regex": "^/api/vehicle\\-types(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vehicle\\-types(?:/)?$"
+    },
+    {
+      "page": "/coordinate",
+      "regex": "^/coordinate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coordinate(?:/)?$"
+    },
+    {
+      "page": "/estimate",
+      "regex": "^/estimate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/estimate(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/help",
+      "regex": "^/help(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/help(?:/)?$"
+    },
+    {
+      "page": "/report/bread",
+      "regex": "^/report/bread(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/report/bread(?:/)?$"
+    },
+    {
+      "page": "/report/counter",
+      "regex": "^/report/counter(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/report/counter(?:/)?$"
+    },
+    {
+      "page": "/report/detail",
+      "regex": "^/report/detail(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/report/detail(?:/)?$"
+    },
+    {
+      "page": "/report/period",
+      "regex": "^/report/period(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/report/period(?:/)?$"
+    },
+    {
+      "page": "/report/single",
+      "regex": "^/report/single(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/report/single(?:/)?$"
+    },
+    {
+      "page": "/setting",
+      "regex": "^/setting(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/setting(?:/)?$"
+    },
+    {
+      "page": "/summary",
+      "regex": "^/summary(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/summary(?:/)?$"
+    },
+    {
+      "page": "/vehicles",
+      "regex": "^/vehicles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vehicles(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
