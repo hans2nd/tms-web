@@ -482,3 +482,27 @@ export function parseApiDateString(dateStr) {
   const d = new Date(isoStr);
   return isNaN(d.getTime()) ? null : d;
 }
+
+export async function copyToClipboard(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    return navigator.clipboard.writeText(text);
+  } else {
+    // Fallback for HTTP
+    const textArea = document.createElement("textarea");
+    textArea.value = text;
+    textArea.style.position = "fixed";
+    textArea.style.top = "-999999px";
+    document.body.appendChild(textArea);
+    textArea.focus();
+    textArea.select();
+    return new Promise((resolve, reject) => {
+      const successful = document.execCommand('copy');
+      document.body.removeChild(textArea);
+      if (successful) {
+        resolve();
+      } else {
+        reject(new Error("Gagal menyalin teks. Gunakan koneksi HTTPS."));
+      }
+    });
+  }
+}

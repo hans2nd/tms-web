@@ -8,6 +8,8 @@ import {
   isDateSunday,
   isPastDate,
   parseCustomerString,
+  calculateStartFinishDates,
+  copyToClipboard,
 } from '@/lib/utils';
 import { useMemo } from 'react';
 
@@ -156,7 +158,7 @@ export default function RoutingTimeTab({ tasks, startDateStr, endDateStr, transl
     if (!soNumber) return;
     try {
       const copyText = String(soNumber).replace(/\s*\(\+\d+\)$/, '');
-      await navigator.clipboard.writeText(copyText);
+      await copyToClipboard(copyText);
       toastSuccess(`${translate('common.copied')}: ${copyText}`);
     } catch (err) {
       toastError(`${translate('common.toast.error')}: ${err.message}`);
